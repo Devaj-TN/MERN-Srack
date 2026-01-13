@@ -1,0 +1,62 @@
+/* src/pages/Dashboard.css */
+.dash-page {
+  padding: 20px 40px;
+}
+
+.dash-sub {
+  margin-top: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.dash-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.dash-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+}
+
+.dash-card h3 {
+  margin: 0 0 2px;
+}
+
+.dash-spec {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.dash-line {
+  margin: 2px 0;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.dash-line span {
+  font-weight: 600;
+}
+
+.dash-status {
+  margin-top: 8px;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.dash-status.upcoming {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.dash-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}

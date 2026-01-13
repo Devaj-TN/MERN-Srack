@@ -1,0 +1,82 @@
+.book-page {
+  display: flex;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.book-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px 22px 26px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.15);
+}
+
+.book-card h2 {
+  margin: 0 0 4px;
+}
+
+.book-sub {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.book-card .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.book-card label {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+.book-card input,
+.book-card select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+.book-card input:focus,
+.book-card select:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 1px #0ea5e9;
+}
+
+.book-summary {
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin: 16px 0;
+}
+
+.book-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #4b5563;
+}
+
+.book-row:last-child {
+  margin-bottom: 0;
+}
+
+.book-total {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed #e5e7eb;
+  font-weight: 600;
+}
+
+.book-btn {
+  width: 100%;
+}

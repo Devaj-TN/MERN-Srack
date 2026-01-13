@@ -1,0 +1,22 @@
+.video-page {
+  padding: 20px 40px;
+}
+
+.video-sub {
+  margin-top: 0;
+  color: #6b7280;
+}
+
+.video-container {
+  margin-top: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  background: #000;
+}
+
+.video-note {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
